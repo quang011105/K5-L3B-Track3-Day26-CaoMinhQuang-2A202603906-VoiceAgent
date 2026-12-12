@@ -1,12 +1,82 @@
 [
-  {"question": "voice agent là cái gì vậy", "expect": "Voice agent là gì?"},
-  {"question": "pipeline cascade hoạt động ra sao", "expect": "Pipeline cascade STT LLM TTS hoạt động như thế nào?"},
-  {"question": "STT là gì", "expect": "Speech-to-Text STT là gì?"},
-  {"question": "tổng hợp giọng nói text to speech", "expect": "Text-to-Speech TTS là gì?"},
-  {"question": "VAD dùng để làm gì", "expect": "VAD phát hiện giọng nói là gì?"},
-  {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
-  {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
-  {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
-  {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {
+    "question": "phòng đào tạo ở phòng nào và mấy giờ mở cửa",
+    "expect": "Giờ làm việc và địa điểm Phòng Đào tạo học vụ?"
+  },
+  {
+    "question": "bao giờ thì được đăng ký tín chỉ học kỳ mới",
+    "expect": "Thời gian và cách đăng ký tín chỉ học phần?"
+  },
+  {
+    "question": "một kỳ được đăng ký tối đa bao nhiêu tín chỉ vậy",
+    "expect": "Số tín chỉ tối thiểu và tối đa mỗi học kỳ?"
+  },
+  {
+    "question": "lỡ đăng ký nhầm môn muốn rút bớt có mất tiền không",
+    "expect": "Thủ tục rút bớt hoặc hủy học phần đã đăng ký?"
+  },
+  {
+    "question": "nghi hoc qua bao nhieu buoi thi bi cam thi",
+    "expect": "Quy định về điểm danh và tỷ lệ nghỉ học tối đa?"
+  },
+  {
+    "question": "GPA bao nhiêu thì được xếp loại giỏi với xuất sắc",
+    "expect": "Cách tính điểm trung bình tích lũy GPA và xếp loại học lực?"
+  },
+  {
+    "question": "khi nào sinh viên bị cảnh báo học vụ hay đuổi học",
+    "expect": "Điều kiện bị cảnh báo học vụ và buộc thôi học?"
+  },
+  {
+    "question": "muốn phúc khảo bài thi thì nộp đơn trong mấy ngày và tốn bao nhiêu",
+    "expect": "Thủ tục phúc khảo điểm thi kết thúc học phần?"
+  },
+  {
+    "question": "bị điểm F có được thi lại không hay phải học lại",
+    "expect": "Quy định thi lại, học lại và học cải thiện điểm?"
+  },
+  {
+    "question": "hom thi bi om dot xuat xin hoan thi the nao",
+    "expect": "Thủ tục xin hoãn thi khi bị ốm hoặc có việc đột xuất?"
+  },
+  {
+    "question": "điều kiện nhận học bổng khuyến khích cần mấy chấm",
+    "expect": "Điều kiện xét học bổng khuyến khích học tập?"
+  },
+  {
+    "question": "học phí một tín chỉ bao nhiêu tiền và đóng bằng cách nào",
+    "expect": "Mức học phí, thời hạn và cách đóng học phí?"
+  },
+  {
+    "question": "em muốn xin bảo lưu kết quả học tập một năm có được không",
+    "expect": "Thủ tục xin bảo lưu kết quả học tập tạm thời?"
+  },
+  {
+    "question": "xin giấy xác nhận sinh viên lấy ở đâu mấy ngày có",
+    "expect": "Cách xin giấy xác nhận sinh viên và bảng điểm?"
+  },
+  {
+    "question": "mất thẻ sinh viên làm lại hết bao nhiêu tiền",
+    "expect": "Thủ tục cấp lại thẻ sinh viên khi bị mất hoặc hỏng?"
+  },
+  {
+    "question": "ra trường cần IELTS hay TOEIC bao nhiêu điểm",
+    "expect": "Điều kiện và chuẩn đầu ra tiếng Anh để xét tốt nghiệp?"
+  },
+  {
+    "question": "căn tin trường hôm nay bán món gì",
+    "expect": null
+  },
+  {
+    "question": "giá vé gửi xe máy ở ký túc xá bao nhiêu một tháng",
+    "expect": null
+  },
+  {
+    "question": "thời tiết Hà Nội ngày mai có mưa không",
+    "expect": null
+  },
+  {
+    "question": "tỷ giá đô la Mỹ hôm nay là bao nhiêu",
+    "expect": null
+  }
 ]
