@@ -74,3 +74,10 @@ def test_summary_never_leaks_api_key(base_env):
     rendered = repr(cfg) + str(cfg.summary())
     assert base_env["OPENAI_API_KEY"] not in rendered
     assert mask_secret("sk-replace_me") == "<chưa đặt>"
+
+
+def test_edge_tts_requires_no_api_key(base_env):
+    cfg = load_config({**base_env, "TTS_PROVIDER": "edge", "TTS_VOICE": "vi-VN-HoaiMyNeural"})
+    cfg.validate()
+    assert "edge" in cfg.required_providers()
+    assert "tts" in cfg.summary()
